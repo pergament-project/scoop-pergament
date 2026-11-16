@@ -3,8 +3,8 @@
 [![Tests](https://github.com/24mu13/scoop-pergament/actions/workflows/ci.yml/badge.svg)](https://github.com/24mu13/scoop-pergament/actions/workflows/ci.yml) [![Excavator](https://github.com/24mu13/scoop-pergament/actions/workflows/excavator.yml/badge.svg)](https://github.com/24mu13/scoop-pergament/actions/workflows/excavator.yml)
 
 A [Scoop](https://scoop.sh) bucket for the portable Windows build of
-[Pergament](https://github.com/v3rm1n0/pergament), an offline reader for JW
-Library publications (`.jwpub`).
+[Pergament](https://github.com/pergament-project/pergament), an offline reader
+for JW Library publications (`.jwpub`).
 
 ## Install
 
@@ -45,5 +45,5 @@ To update by hand, with Scoop installed:
 ## Issues
 
 Problems with the app itself belong in
-[v3rm1n0/pergament](https://github.com/v3rm1n0/pergament/issues); problems with
-installing it through Scoop belong here.
+[pergament-project/pergament](https://github.com/pergament-project/pergament/issues);
+problems with installing it through Scoop belong here.

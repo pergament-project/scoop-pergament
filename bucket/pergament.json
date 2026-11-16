@@ -1,7 +1,7 @@
 {
     "version": "1.9.1",
     "description": "Offline reader for JW Library publications (.jwpub)",
-    "homepage": "https://github.com/v3rm1n0/pergament",
+    "homepage": "https://github.com/pergament-project/pergament",
     "license": "GPL-3.0-only",
     "notes": [
         "Requires the Microsoft Edge WebView2 Runtime (preinstalled on Windows 10/11).",
@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/v3rm1n0/pergament/releases/download/v1.9.1/Pergament-1.9.1-windows-x86_64.zip",
+            "url": "https://github.com/pergament-project/pergament/releases/download/v1.9.1/Pergament-1.9.1-windows-x86_64.zip",
             "hash": "382469cb1979704b4ac34bd50a58fa9f4099215fdf8844c84bf18e3d9c947606",
             "extract_dir": "Pergament-1.9.1-windows-x86_64"
         }
@@ -25,7 +25,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/v3rm1n0/pergament/releases/download/v$version/Pergament-$version-windows-x86_64.zip",
+                "url": "https://github.com/pergament-project/pergament/releases/download/v$version/Pergament-$version-windows-x86_64.zip",
                 "extract_dir": "Pergament-$version-windows-x86_64"
             }
         }
