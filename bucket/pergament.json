@@ -1,5 +1,5 @@
 {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "description": "Offline reader for JW Library publications (.jwpub)",
     "homepage": "https://github.com/pergament-project/pergament",
     "license": "GPL-3.0-only",
@@ -9,9 +9,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pergament-project/pergament/releases/download/v1.9.1/Pergament-1.9.1-windows-x86_64.zip",
-            "hash": "382469cb1979704b4ac34bd50a58fa9f4099215fdf8844c84bf18e3d9c947606",
-            "extract_dir": "Pergament-1.9.1-windows-x86_64"
+            "url": "https://github.com/pergament-project/pergament/releases/download/v1.9.2/Pergament-1.9.2-windows-x86_64.zip",
+            "hash": "ec345fc084b257729e58aa329f463a7afb7a0f75f7f11a482534a33dceb12d10",
+            "extract_dir": "Pergament-1.9.2-windows-x86_64"
         }
     },
     "bin": "pergament.exe",
